@@ -1,0 +1,5 @@
+{
+  "name": "ReadmeAI",
+  "description": "An AI-powered application that connects to your GitHub account (simulated), lets you select a repository, and automatically generates a professional README.md file. It features an interactive gallery to select the perfect banner image from Unsplash based on your project's content, or it can automatically generate one for you. Includes a rendered preview and copyable Markdown code.",
+  "requestFramePermissions": []
+}
